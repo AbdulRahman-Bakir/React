@@ -1,0 +1,143 @@
+{
+  "title": "General Knowledge Quiz",
+  "description": "Ten multiple-choice questions covering science, geography, history and the web. You have 60 seconds per question — leave one unanswered and you lose a point. Pick an answer to see instantly whether you got it right.",
+  "questionCount": 10,
+  "secondsPerQuestion": 60,
+  "scoring": {
+    "correct": 1,
+    "incorrect": 0,
+    "timedOut": -1
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "category": "Science",
+      "question": "Which planet is known as the Red Planet?",
+      "options": [
+        { "id": "a", "text": "Venus" },
+        { "id": "b", "text": "Mars" },
+        { "id": "c", "text": "Jupiter" },
+        { "id": "d", "text": "Mercury" }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Iron oxide (rust) in the Martian soil gives the surface its reddish colour."
+    },
+    {
+      "id": "q2",
+      "category": "Geography",
+      "question": "What is the capital city of Australia?",
+      "options": [
+        { "id": "a", "text": "Sydney" },
+        { "id": "b", "text": "Melbourne" },
+        { "id": "c", "text": "Canberra" },
+        { "id": "d", "text": "Perth" }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Canberra was purpose-built as a compromise between rivals Sydney and Melbourne."
+    },
+    {
+      "id": "q3",
+      "category": "Art",
+      "question": "Who painted the Mona Lisa?",
+      "options": [
+        { "id": "a", "text": "Michelangelo" },
+        { "id": "b", "text": "Raphael" },
+        { "id": "c", "text": "Leonardo da Vinci" },
+        { "id": "d", "text": "Donatello" }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Leonardo painted it in the early 1500s; it hangs in the Louvre in Paris."
+    },
+    {
+      "id": "q4",
+      "category": "Geography",
+      "question": "Which is the largest ocean on Earth?",
+      "options": [
+        { "id": "a", "text": "Atlantic Ocean" },
+        { "id": "b", "text": "Indian Ocean" },
+        { "id": "c", "text": "Arctic Ocean" },
+        { "id": "d", "text": "Pacific Ocean" }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The Pacific covers roughly a third of the planet's surface."
+    },
+    {
+      "id": "q5",
+      "category": "Science",
+      "question": "What is the chemical symbol for gold?",
+      "options": [
+        { "id": "a", "text": "Go" },
+        { "id": "b", "text": "Au" },
+        { "id": "c", "text": "Ag" },
+        { "id": "d", "text": "Gd" }
+      ],
+      "correctOptionId": "b",
+      "explanation": "From the Latin 'aurum'. Ag is silver, Gd is gadolinium."
+    },
+    {
+      "id": "q6",
+      "category": "Technology",
+      "question": "Which language runs natively in a web browser?",
+      "options": [
+        { "id": "a", "text": "Python" },
+        { "id": "b", "text": "C++" },
+        { "id": "c", "text": "JavaScript" },
+        { "id": "d", "text": "Java" }
+      ],
+      "correctOptionId": "c",
+      "explanation": "JavaScript is the only language browsers execute directly; everything else compiles down to it or to WebAssembly."
+    },
+    {
+      "id": "q7",
+      "category": "History",
+      "question": "In which year did the Berlin Wall fall?",
+      "options": [
+        { "id": "a", "text": "1987" },
+        { "id": "b", "text": "1991" },
+        { "id": "c", "text": "1989" },
+        { "id": "d", "text": "1985" }
+      ],
+      "correctOptionId": "c",
+      "explanation": "The crossings opened on 9 November 1989; German reunification followed in 1990."
+    },
+    {
+      "id": "q8",
+      "category": "Mathematics",
+      "question": "What is the smallest prime number?",
+      "options": [
+        { "id": "a", "text": "0" },
+        { "id": "b", "text": "1" },
+        { "id": "c", "text": "2" },
+        { "id": "d", "text": "3" }
+      ],
+      "correctOptionId": "c",
+      "explanation": "2 is the smallest prime — and the only even one. 1 is excluded by definition."
+    },
+    {
+      "id": "q9",
+      "category": "Nature",
+      "question": "What is the largest mammal alive today?",
+      "options": [
+        { "id": "a", "text": "African elephant" },
+        { "id": "b", "text": "Blue whale" },
+        { "id": "c", "text": "Giraffe" },
+        { "id": "d", "text": "Orca" }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Blue whales reach around 30 metres — the largest animal known to have existed."
+    },
+    {
+      "id": "q10",
+      "category": "Technology",
+      "question": "What does HTTP stand for?",
+      "options": [
+        { "id": "a", "text": "HyperText Transfer Protocol" },
+        { "id": "b", "text": "HighText Transport Protocol" },
+        { "id": "c", "text": "HyperText Transport Package" },
+        { "id": "d", "text": "Hyperlink Text Transfer Process" }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Defined by Tim Berners-Lee at CERN as part of the original World Wide Web."
+    }
+  ]
+}
