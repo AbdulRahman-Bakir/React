@@ -1,8 +1,9 @@
 import Header from "./components/Header";
 import CurrentWeather from "./components/CurrentWeather";
 import HourlyTimeline from "./components/HourlyTimeline";
-import { useState, useEffect } from "react";
 import WeatherDetails from "./components/WeatherDetails";
+import WeatherSkeleton from "./components/WeatherSkeleton";
+import { useState, useEffect } from "react";
 
 const DEFAULT_LOCATION = { name: "Tripoli", query: "Tripoli, Lebanon" };
 
@@ -89,10 +90,8 @@ function App() {
           </p>
         )}
 
-        {!selectedLocation && (
-          <p className="mt-6 text-gray-500">Detecting your location…</p>
-        )}
-        {isLoading && <p className="mt-6 text-gray-500">Loading Weather...</p>}
+        
+        {(isLoading || !selectedLocation) && <WeatherSkeleton />}
         {error && <p className="mt-6 text-red-500">{error}</p>}
         {!isLoading && !error && weather && (
           <>

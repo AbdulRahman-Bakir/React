@@ -1,5 +1,6 @@
 import weatherIcons from "../weatherIcons.js";
 import { Cloud, Droplets, Wind } from "lucide-react";
+import { motion } from "motion/react";
 
 function HourRow({ title, hours, timezone }) {
   return (
@@ -58,7 +59,12 @@ function HourlyTimeline({ weather }) {
     (h) => h.time > currentHour && h.time <= end,
   );
   return (
-    <div className="mt-6 bg-white rounded-lg shadow-md p-6">
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.4, delay: 0.1 }}
+      className="mt-6 bg-white rounded-lg shadow-md p-6"
+    >
       <h2 className="text-lg font-semibold">48-Hour Timeline</h2>
       <HourRow
         title="Past 24 hours"
@@ -70,7 +76,7 @@ function HourlyTimeline({ weather }) {
         hours={nextHours}
         timezone={weather.timezone}
       />
-    </div>
+    </motion.div>
   );
 }
 

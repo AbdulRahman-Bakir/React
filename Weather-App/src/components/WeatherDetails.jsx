@@ -1,3 +1,5 @@
+import { motion } from "motion/react";
+
 function uvLabel(uv) {
   if (uv <= 2) return "Low";
   if (uv <= 5) return "Moderate";
@@ -45,21 +47,25 @@ function WeatherDetails({ weather }) {
   ];
 
   return (
-    <div className="mt-6 bg-white rounded-lg shadow-md p-6">
-        <h2 className="text-lg font-semibold">Weather Details</h2>
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.4, delay: 0.2 }}
+      className="mt-6 bg-white rounded-lg shadow-md p-6"
+    >
+      <h2 className="text-lg font-semibold">Weather Details</h2>
 
-        <div className="mt-4 grid grid-cols-2 sm:grid-cols-4 gap-3">
-            {details.map((d) => (
-                <div key={d.label} className="bg-gray-50 rounded-lg p-4">
-                    <p className="text-sm text-gray-500 ">{d.label}</p>
-                    <p className="text-2xl font-semibold mt-1">{d.value}</p>
-                    <p className="text-xs text-gray-400 mt-1">{d.sub}</p>
-
-                </div>
-            ))}
-        </div>
-    </div>
-  )
+      <div className="mt-4 grid grid-cols-2 sm:grid-cols-4 gap-3">
+        {details.map((d) => (
+          <div key={d.label} className="bg-gray-50 rounded-lg p-4">
+            <p className="text-sm text-gray-500 ">{d.label}</p>
+            <p className="text-2xl font-semibold mt-1">{d.value}</p>
+            <p className="text-xs text-gray-400 mt-1">{d.sub}</p>
+          </div>
+        ))}
+      </div>
+    </motion.div>
+  );
 }
 
 export default WeatherDetails;
